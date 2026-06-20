@@ -1,0 +1,54 @@
+{
+  "name": "obsidium-vue",
+  "version": "1.1.0",
+  "description": "A fully featured, dependency-free lightbox component for displaying image, video and text collections for Vue 3 and Nuxt 4",
+  "author": "Sergey Volkar <volkar.sergey@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://obsidium.syntheticsymbiosis.com",
+  "repository": "git+https://github.com/volkar/obsidium-vue.git",
+  "keywords": ["vue", "nuxt", "lightbox", "gallery", "exif", "swipe", "image-viewer"],
+  "type": "module",
+
+  "main": "./dist/obsidium.cjs.js",
+  "module": "./dist/obsidium.es.js",
+  "types": "./dist/index.d.ts",
+
+  "files": [
+    "dist",
+    "README.md",
+    "src/animations",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/obsidium.es.js",
+      "require": "./dist/obsidium.cjs.js"
+    },
+    "./nuxt": {
+      "import": "./dist/nuxt-module.es.js",
+      "require": "./dist/nuxt-module.cjs.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./animations/*": "./src/animations/*"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@nuxt/kit": "^4.4.8",
+    "@nuxt/schema": "^4.4.8",
+    "@types/node": "^25.9.3",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.2.2",
+    "vite": "^5.2.0",
+    "vite-plugin-dts": "^3.8.1",
+    "vue": "^3.4.21",
+    "vue-tsc": "^2.0.0"
+  }
+}
