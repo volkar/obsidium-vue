@@ -6,6 +6,10 @@ Obsidium is a native Vue 3 / Nuxt 4 component built with the Composition API. It
 
 ![Preview](https://github.com/volkar/obsidium/blob/main/preview.jpg?raw=true)
 
+## Vanilla JS version
+
+It's right [here](https://github.com/volkar/obsidium)!
+
 ## Live demo
 
 See it in action: [obsidium.syntheticsymbiosis.com](https://obsidium.syntheticsymbiosis.com)
